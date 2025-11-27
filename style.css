@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background: #f5f7fa;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #003366;
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 80px;
+  background: linear-gradient(to right, #004080, #0066cc);
+  color: white;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  padding: 12px 25px;
+  background: #ffd700;
+  color: black;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background: white;
+  color: #004080;
+}
+
+.hero-img img {
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Highlights */
+.highlights {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.highlights .card {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.highlights .card:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #003366;
+  color: white;
+  margin-top: 20px;
+  /* Infrastructure Image Gallery */
+.infra-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* smaller images */
+  gap: 15px;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+.infra-gallery img {
+  width: 90%;              /* smaller width */
+  height: 150px;           /* reduced height */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Rotate the first image */
+.infra-gallery img:first-child {
+  transform: rotate(-5deg);
+}
+
+.infra-gallery img:hover {
+  transform: scale(1.05) rotate(0deg); /* Hover makes it normal & zoom */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+}
